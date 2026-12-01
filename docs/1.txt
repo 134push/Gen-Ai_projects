@@ -1,0 +1,9 @@
+lang chian components
+
+- models text genrations reasoning semantic understanding 
+- tools web search data access 
+- agents it establish connction between tools and model
+- memory store previous interactions
+- retrievers it retrives the data from vector stores   data 
+- document processing loding extra datas from external/ docs / databases     
+- vector stores to store vectors embedding databases 
